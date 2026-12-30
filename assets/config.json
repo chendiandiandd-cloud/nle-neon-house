@@ -1,0 +1,33 @@
+{
+  "size": [
+    540,
+    960
+  ],
+  "frames": 280,
+  "fps": 24,
+  "words": [
+    "house"
+  ],
+  "name": "霓虹色块搭楼房",
+  "slug": "nle-neon-house",
+  "qa": [
+    21,
+    52,
+    101,
+    188,
+    239,
+    274
+  ],
+  "slots": 3,
+  "keys": [
+    "inputs",
+    "audio",
+    "cycle",
+    "words"
+  ],
+  "decode": [
+    0,
+    0,
+    0
+  ]
+}
